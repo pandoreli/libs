@@ -1,0 +1,26 @@
+{
+  "name": "libs",
+  "version": "1.0.0",
+  "description": "A collection of small node utility packages",
+  "packageManager": "npm@10.2.3",
+  "workspaces": [
+    "packages/*"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pandoreli/libs.git"
+  },
+  "author": "Espen Hellerud",
+  "license": "MIT",
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "release": "changeset version && npm run build --workspaces && changeset publish"
+  },
+  "devDependencies": {
+    "changeset": "^0.2.6",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.2"
+  }
+}
